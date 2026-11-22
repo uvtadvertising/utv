@@ -15,7 +15,7 @@ export const privacyPolicy: LegalPage = {
   title: "Privacy Policy",
   lastUpdated: "19 September 2026",
   intro:
-    "This Privacy Policy explains how UVT Advertising Ltd (“UVT”, “we”, “us”) collects, uses, and protects your personal information when you visit our website or engage our services.",
+    "This Privacy Policy explains how UVT Advertising (“UVT”, “we”, “us”) collects, uses, and protects your personal information when you visit our website or engage our services.",
   sections: [
     {
       heading: "1. Who we are",
@@ -147,7 +147,7 @@ export const cookiePolicy: LegalPage = {
   title: "Cookie Policy",
   lastUpdated: "19 September 2026",
   intro:
-    "This Cookie Policy explains how UVT Advertising Ltd uses cookies and similar technologies on our website, and the choices you have.",
+    "This Cookie Policy explains how UVT Advertising uses cookies and similar technologies on our website, and the choices you have.",
   sections: [
     {
       heading: "1. What are cookies?",

@@ -35,7 +35,7 @@ const groups = [
       ["Can I meet you face-to-face?", "Yes. If you are based in Staffordshire, we are happy to meet you at your premises or somewhere convenient. We are based in Stoke-on-Trent, so we are never far away."],
       ["How do we communicate during a project?", "Whatever works best for you. Email, phone, WhatsApp, or in-person meetings. You will always have a direct point of contact."],
       ["How quickly do you reply to messages?", "We reply to all enquiries within 24 hours, usually much sooner. If you call during business hours, you will speak to a real person."],
-      ["What are your business hours?", "Monday to Friday, 9am – 6pm. We also respond to urgent messages outside these hours when possible."],
+      ["What are your business hours?", "Monday to Friday, 9am – 6:30pm. We also respond to urgent messages outside these hours when possible."],
     ],
   },
   {
