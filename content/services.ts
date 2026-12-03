@@ -123,4 +123,40 @@ export const services = [
     perfectFor:
       "Businesses wanting to reach more customers at a lower cost per click.",
   },
+  {
+    id: "ui-ux-design",
+    slug: "ui-ux-design",
+    title: "UI/UX Design",
+    icon: "🧭",
+    description:
+      "Creating intuitive, user-centered digital experiences that improve usability, engagement, and conversions.",
+    tags: ["User research", "Prototyping", "Accessibility"],
+    highlights: [
+      "User journeys and information architecture",
+      "Wireframes and interactive prototypes",
+      "Responsive layouts for desktop, tablet, and mobile",
+      "Usability and accessibility reviews",
+      "Consistent reusable design systems",
+    ],
+    perfectFor:
+      "Businesses planning a new digital product or improving an existing website experience.",
+  },
+  {
+    id: "paid-social-campaigns",
+    slug: "paid-social-campaigns",
+    title: "Paid Social Campaigns",
+    icon: "📣",
+    description:
+      "Offer-led Facebook and Instagram campaigns that pair thumb-stopping creative with a clear path from ad engagement to a qualified WhatsApp enquiry.",
+    tags: ["Facebook & Instagram", "Campaign creative", "WhatsApp leads"],
+    highlights: [
+      "Campaign concepts built around one standout offer and supporting service promotions",
+      "Collection-ad creative and seasonal campaign planning",
+      "Facebook and Instagram targeting for Stoke-on-Trent and nearby areas",
+      "WhatsApp call-to-action with a pre-filled message to carry the offer into chat",
+      "Lead tracking for conversations, confirmed enquiries, and cost per lead",
+    ],
+    perfectFor:
+      "Local businesses that want to promote a clear offer, reach nearby customers, and turn social ad interest into conversations.",
+  },
 ] as const;

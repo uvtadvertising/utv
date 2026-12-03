@@ -44,6 +44,11 @@ function isActive(pathname: string, href: string) {
 
 export function Header() {
   const pathname = usePathname();
+  const hasLightHero =
+    pathname === "/services/paid-social-campaigns" ||
+    pathname === "/services/seo" ||
+    pathname === "/services/ui-ux-design" ||
+    pathname === "/services/web-development";
   const reduce = useReducedMotion();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -88,7 +93,7 @@ export function Header() {
       <div
         className={cn(
           "border-b transition-[background-color,border-color,backdrop-filter] duration-300",
-          scrolled || open || areasOpen
+          scrolled || open || areasOpen || hasLightHero
             ? "border-white/10 bg-background/80 backdrop-blur-xl"
             : "border-transparent bg-transparent",
         )}
