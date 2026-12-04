@@ -16,13 +16,14 @@ export const agency = {
 } as const;
 
 export const serviceLinks = [
-  { label: "Web Development", href: "/services#web-development" },
-  { label: "App Development", href: "/services#app-development" },
-  { label: "Graphic Design", href: "/services#graphic-design" },
-  { label: "SEO", href: "/services#seo" },
-  { label: "Google Ads", href: "/services#google-ads" },
-  { label: "Meta Ads", href: "/services#meta-ads" },
-  { label: "Microsoft Ads", href: "/services#microsoft-ads" },
+  { label: "Web Development", href: "/services/web-development" },
+  { label: "Graphic Design", href: "/services/graphic-design" },
+  { label: "UI/UX Design", href: "/services/ui-ux-design" },
+  { label: "SEO", href: "/services/seo" },
+  { label: "Google Ads", href: "/services/google-ads" },
+  { label: "Meta Ads", href: "/services/meta-ads" },
+  { label: "Paid Social Campaigns", href: "/services/paid-social-campaigns" },
+  { label: "Microsoft Ads", href: "/services/microsoft-ads" },
 ] as const;
 
 export const serviceAreas = [

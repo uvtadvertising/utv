@@ -30,13 +30,6 @@ const offers = [
     discount: "25%",
     audience: "Shops, cafes and local services",
   },
-  {
-    number: "04",
-    name: "App development",
-    detail: "A custom app for your customers",
-    discount: "25%",
-    audience: "Startups and growing businesses",
-  },
 ];
 
 const seasonalOffers = [
@@ -166,12 +159,11 @@ function AdCreativePreview() {
           </span>
         </div>
 
-        <div className="grid grid-cols-4 gap-1.5 border-t border-[#e7ebf0] bg-[#f5f7fa] p-2.5 sm:gap-2 sm:p-3">
+        <div className="grid grid-cols-3 gap-1.5 border-t border-[#e7ebf0] bg-[#f5f7fa] p-2.5 sm:gap-2 sm:p-3">
           {[
             ["30%", "Web"],
             ["30%", "SEO + Ads"],
             ["25%", "Social"],
-            ["25%", "Apps"],
           ].map(([discount, label]) => (
             <div
               key={label}
@@ -200,11 +192,11 @@ export function PaidSocialCampaignDetail() {
         <div className="pointer-events-none absolute -left-40 top-[45%] size-[400px] rounded-full bg-[#e6f4ee] blur-[120px]" />
         <div className="relative mx-auto max-w-7xl px-5 pb-16 pt-28 sm:px-8 sm:pb-20 sm:pt-32 lg:px-16 lg:pb-24">
           <Link
-            href="/portfolio"
+            href="/services"
             className="inline-flex items-center gap-2 text-sm font-medium text-[#68778d] transition-colors hover:text-[#347fff]"
           >
             <ArrowIcon className="size-3.5 rotate-180" />
-            Back to portfolio
+            All services
           </Link>
 
           <div className="mt-9 grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10">

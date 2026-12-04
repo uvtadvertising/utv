@@ -28,7 +28,6 @@ const beliefs = [
 
 const team = [
   ["Web Developers", "building fast, beautiful websites that convert"],
-  ["App Developers", "creating custom mobile apps for your business"],
   ["Graphic Designers", "designing logos, branding, and visuals that stand out"],
   ["SEO Experts", "helping you rank higher on Google"],
   ["Google Ads Specialists", "managing campaigns that bring real leads"],
@@ -89,7 +88,7 @@ export default function AboutPage() {
               </p>
               <p>Big agencies charge thousands of pounds per month. Small businesses in Stoke and Staffordshire were being priced out. They were stuck with bad websites, no SEO, and no way to compete online.</p>
               <p className="font-semibold text-black">We decided to change that.</p>
-              <p>We built a team of experts in web development, app development, graphic design, SEO, Google Ads, Meta Ads, and Microsoft Ads. We kept our prices fair. And we made it our mission to help local businesses grow online without breaking the bank.</p>
+              <p>We built a team of experts in web development, graphic design, SEO, Google Ads, Meta Ads, and Microsoft Ads. We kept our prices fair. And we made it our mission to help local businesses grow online without breaking the bank.</p>
             </div>
           </div>
         </div>

@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "UVT Advertising",
   description:
-    "Affordable digital marketing for Stoke-on-Trent and Staffordshire businesses. Websites, apps, design, SEO, and ads - all under one roof.",
+    "Affordable digital marketing for Stoke-on-Trent and Staffordshire businesses. Websites, design, SEO, and ads - all under one roof.",
   url: "https://www.uvtadvertising.co.uk",
   ogImage: "/images/og-image.png",
   nav: [

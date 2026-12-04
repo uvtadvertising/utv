@@ -21,7 +21,7 @@ const groups = [
   {
     title: "Services & What We Do",
     items: [
-      ["What services do you offer?", "Web Development, App Development, Graphic Design, SEO, Google Ads, Meta Ads (Facebook & Instagram), and Microsoft Ads. All under one roof. One point of contact."],
+      ["What services do you offer?", "Web Development, UI/UX Design, Graphic Design, SEO, Google Ads, Meta Ads (Facebook & Instagram), Paid Social Campaigns, and Microsoft Ads. All under one roof. One point of contact."],
       ["Can I hire you for just one service?", "Yes. You can hire us for just a website, just SEO, just ads — whatever you need. You do not have to buy everything."],
       ["Do you work with small businesses?", "Yes. Most of our clients are small and medium businesses across Stoke-on-Trent and Staffordshire. We are built for local businesses."],
       ["Do you work with businesses outside Staffordshire?", "Yes. While our focus is Staffordshire, we work with clients across the UK remotely."],

@@ -100,11 +100,11 @@ export function SeoCaseStudyDetail() {
         <div className="pointer-events-none absolute -right-32 -top-32 size-[520px] rounded-full bg-[#dcecff] blur-[110px]" />
         <div className="relative mx-auto max-w-7xl px-5 pb-14 pt-28 sm:px-8 sm:pb-16 sm:pt-32 lg:px-16 lg:pb-20">
           <Link
-            href="/portfolio"
+            href="/services"
             className="inline-flex items-center gap-2 text-sm font-medium text-[#687b99] transition-colors hover:text-[#1765df]"
           >
             <ArrowIcon className="size-3.5 rotate-180" />
-            Back to portfolio
+            All services
           </Link>
 
           <div className="mt-8 grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
