@@ -7,8 +7,11 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowIcon } from "@/components/icons/arrow";
 import { serviceAreas } from "@/content/agency";
+import { services } from "@/content/services";
 import { siteConfig } from "@/lib/site";
 import { cn } from "@/lib/utils";
+
+const featuredServices = services.slice(0, 4);
 
 const navIcons: Record<string, ReactNode> = {
   "/": (
@@ -52,11 +55,25 @@ export function Header() {
   const reduce = useReducedMotion();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
   const [areasOpen, setAreasOpen] = useState(false);
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
   const [mobileAreasOpen, setMobileAreasOpen] = useState(false);
+  const servicesCloseTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const servicesButtonRef = useRef<HTMLButtonElement>(null);
 
   const areasActive = serviceAreas.some((area) => isActive(pathname, area.href));
+
+  function showServices() {
+    if (servicesCloseTimer.current) clearTimeout(servicesCloseTimer.current);
+    setServicesOpen(true);
+  }
+
+  function hideServices() {
+    if (servicesCloseTimer.current) clearTimeout(servicesCloseTimer.current);
+    servicesCloseTimer.current = setTimeout(() => setServicesOpen(false), 140);
+  }
 
   function showAreas() {
     if (closeTimer.current) clearTimeout(closeTimer.current);
@@ -77,7 +94,9 @@ export function Header() {
 
   useEffect(() => {
     setOpen(false);
+    setServicesOpen(false);
     setAreasOpen(false);
+    setMobileServicesOpen(false);
     setMobileAreasOpen(false);
   }, [pathname]);
 
@@ -93,7 +112,7 @@ export function Header() {
       <div
         className={cn(
           "border-b transition-[background-color,border-color,backdrop-filter] duration-300",
-          scrolled || open || areasOpen || hasLightHero
+          scrolled || open || servicesOpen || areasOpen || hasLightHero
             ? "border-white/10 bg-background/80 backdrop-blur-xl"
             : "border-transparent bg-transparent",
         )}
@@ -105,6 +124,102 @@ export function Header() {
 
           <nav className="hidden items-center gap-1 rounded-full border border-white/8 bg-white/[0.04] p-1.5 lg:flex" aria-label="Primary">
             {siteConfig.nav.map((item) => {
+              if (item.href === "/services") {
+                return (
+                  <div
+                    key={item.href}
+                    className="relative"
+                    onMouseEnter={showServices}
+                    onMouseLeave={hideServices}
+                    onFocus={showServices}
+                    onBlur={(event) => {
+                      const nextTarget = event.relatedTarget;
+                      if (!(nextTarget instanceof Node) || !event.currentTarget.contains(nextTarget)) {
+                        hideServices();
+                      }
+                    }}
+                    onKeyDown={(event) => {
+                      if (event.key === "Escape") {
+                        setServicesOpen(false);
+                        servicesButtonRef.current?.focus();
+                      }
+                    }}
+                  >
+                    <button
+                      ref={servicesButtonRef}
+                      type="button"
+                      aria-expanded={servicesOpen}
+                      aria-controls="services-dropdown"
+                      onClick={() => setServicesOpen(true)}
+                      className={cn(
+                        "inline-flex items-center gap-1 rounded-full px-4 py-2 text-sm font-medium transition-colors",
+                        isActive(pathname, item.href) || servicesOpen
+                          ? "bg-white/10 text-foreground"
+                          : "text-muted hover:bg-white/5 hover:text-foreground",
+                      )}
+                    >
+                      {item.label}
+                      <svg viewBox="0 0 12 12" className={cn("size-3 transition-transform", servicesOpen && "rotate-180")} fill="none" aria-hidden>
+                        <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                      </svg>
+                    </button>
+                    <AnimatePresence>
+                      {servicesOpen && (
+                        <motion.div
+                          id="services-dropdown"
+                          initial={reduce ? { opacity: 1 } : { opacity: 0, y: 8 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          exit={{ opacity: 0, y: 6 }}
+                          className="absolute left-1/2 top-full z-50 w-[30rem] max-w-[calc(100vw-2rem)] -translate-x-1/2 pt-3"
+                          onMouseEnter={showServices}
+                          onMouseLeave={hideServices}
+                        >
+                          <div className="overflow-hidden rounded-[1.4rem] border border-white/10 bg-[#0c1424] p-3.5 shadow-[0_24px_70px_rgba(0,0,0,0.5)] sm:p-4">
+                            <div className="mb-3 flex items-end justify-between gap-4 px-1">
+                              <div>
+                                <p className="text-[9px] font-bold tracking-[0.16em] text-accent">WHAT WE DO</p>
+                                <p className="mt-1 text-sm font-semibold text-foreground">Find the right service</p>
+                              </div>
+                              <span className="hidden text-[11px] text-muted sm:block">Built around your next step</span>
+                            </div>
+                            <div className="grid grid-cols-2 gap-2">
+                              {featuredServices.map((service) => (
+                                <Link
+                                  key={service.slug}
+                                  href={`/services/${service.slug}`}
+                                  onClick={() => setServicesOpen(false)}
+                                  className="group flex min-w-0 items-center gap-2.5 rounded-xl border border-white/[0.08] bg-[#111d31] p-2.5 transition-colors hover:border-accent/30 hover:bg-[#172b45]"
+                                >
+                                  <span className="flex size-8 shrink-0 items-center justify-center rounded-lg border border-accent/15 bg-accent/10 text-base">
+                                    {service.icon}
+                                  </span>
+                                  <span className="min-w-0">
+                                    <span className="block text-[13px] font-semibold leading-snug text-foreground transition-colors group-hover:text-accent">
+                                      {service.title}
+                                    </span>
+                                    <span className="mt-1 block text-[10px] leading-snug text-muted">
+                                      {service.tags.slice(0, 2).join(" · ")}
+                                    </span>
+                                  </span>
+                                </Link>
+                              ))}
+                            </div>
+                            <Link
+                              href="/services"
+                              onClick={() => setServicesOpen(false)}
+                              className="mt-2.5 flex items-center justify-between rounded-xl border border-accent/20 bg-[#14243a] px-3.5 py-2.5 text-[13px] font-semibold text-foreground transition-colors hover:border-accent/35 hover:bg-[#1a304a]"
+                            >
+                              View all services
+                              <ArrowIcon className="size-3.5 text-accent" />
+                            </Link>
+                          </div>
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  </div>
+                );
+              }
+
               if (item.href === "/contact") {
                 return (
                   <div key="areas-and-contact" className="flex items-center gap-1">
@@ -205,6 +320,51 @@ export function Header() {
               <nav className="flex flex-1 flex-col gap-1 overflow-y-auto px-4 py-5">
                 {siteConfig.nav.map((item) => (
                   <div key={item.href}>
+                    {item.href === "/services" && (
+                      <div className="mb-1">
+                        <button
+                          type="button"
+                          aria-expanded={mobileServicesOpen}
+                          onClick={() => setMobileServicesOpen((value) => !value)}
+                          className={cn(
+                            "flex w-full items-center justify-between rounded-xl px-3.5 py-3.5 text-sm font-medium",
+                            isActive(pathname, item.href) ? "bg-accent/15 text-accent" : "text-muted",
+                          )}
+                        >
+                          <span className="flex items-center gap-3">
+                            <span className="flex size-9 items-center justify-center rounded-lg border border-white/10">
+                              <svg className="size-4" viewBox="0 0 24 24" fill="none" aria-hidden>
+                                {navIcons[item.href]}
+                              </svg>
+                            </span>
+                            {item.label}
+                          </span>
+                          <span>{mobileServicesOpen ? "−" : "+"}</span>
+                        </button>
+                        {mobileServicesOpen && (
+                          <div className="pb-2">
+                            {featuredServices.map((service) => (
+                              <Link
+                                key={service.slug}
+                                href={`/services/${service.slug}`}
+                                className="flex items-center gap-2 rounded-xl px-6 py-2.5 text-sm text-foreground"
+                                onClick={() => setOpen(false)}
+                              >
+                                <span aria-hidden>{service.icon}</span>
+                                {service.title}
+                              </Link>
+                            ))}
+                            <Link
+                              href="/services"
+                              className="block rounded-xl px-6 py-2.5 text-sm font-semibold text-accent"
+                              onClick={() => setOpen(false)}
+                            >
+                              View all services
+                            </Link>
+                          </div>
+                        )}
+                      </div>
+                    )}
                     {item.href === "/contact" && (
                       <div className="mb-1">
                         <button type="button" className="flex w-full items-center justify-between rounded-xl px-3.5 py-3.5 text-sm font-medium text-muted" onClick={() => setMobileAreasOpen((v) => !v)}>
@@ -219,21 +379,23 @@ export function Header() {
                           ))}
                       </div>
                     )}
-                    <Link
-                      href={item.href}
-                      className={cn(
-                        "flex items-center gap-3 rounded-xl px-3.5 py-3.5 text-sm font-medium",
-                        isActive(pathname, item.href) ? "bg-accent/15 text-accent" : "text-muted",
-                      )}
-                      onClick={() => setOpen(false)}
-                    >
-                      <span className="flex size-9 items-center justify-center rounded-lg border border-white/10">
-                        <svg className="size-4" viewBox="0 0 24 24" fill="none" aria-hidden>
-                          {navIcons[item.href]}
-                        </svg>
-                      </span>
-                      {item.label}
-                    </Link>
+                    {item.href !== "/services" && (
+                      <Link
+                        href={item.href}
+                        className={cn(
+                          "flex items-center gap-3 rounded-xl px-3.5 py-3.5 text-sm font-medium",
+                          isActive(pathname, item.href) ? "bg-accent/15 text-accent" : "text-muted",
+                        )}
+                        onClick={() => setOpen(false)}
+                      >
+                        <span className="flex size-9 items-center justify-center rounded-lg border border-white/10">
+                          <svg className="size-4" viewBox="0 0 24 24" fill="none" aria-hidden>
+                            {navIcons[item.href]}
+                          </svg>
+                        </span>
+                        {item.label}
+                      </Link>
+                    )}
                   </div>
                 ))}
               </nav>

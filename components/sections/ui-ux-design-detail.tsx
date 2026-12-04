@@ -259,11 +259,11 @@ export function UiUxDesignDetail() {
         <div className="pointer-events-none absolute -left-40 top-[45%] size-[400px] rounded-full bg-[#e7f4ed] blur-[120px]" />
         <div className="relative mx-auto max-w-7xl px-5 pb-16 pt-28 sm:px-8 sm:pb-20 sm:pt-32 lg:px-16 lg:pb-24">
           <Link
-            href="/portfolio"
+            href="/services"
             className="inline-flex items-center gap-2 text-sm font-medium text-[#68778d] transition-colors hover:text-[#347fff]"
           >
             <ArrowIcon className="size-3.5 rotate-180" />
-            Back to portfolio
+            All services
           </Link>
 
           <div className="mt-9 grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">

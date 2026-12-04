@@ -6,7 +6,6 @@ import { agency } from "@/content/agency";
 
 const needs = [
   "Website Design / Development",
-  "App Development",
   "Graphic Design / Branding",
   "SEO",
   "Google Ads",

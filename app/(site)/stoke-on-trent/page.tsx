@@ -4,7 +4,7 @@ import { LocationView } from "@/components/sections/location-view";
 export const metadata: Metadata = {
   title: "Digital Marketing Agency in Stoke-on-Trent | UVT Advertising",
   description:
-    "Web development, apps, design, SEO, Google Ads, Meta Ads, and Microsoft Ads for businesses in Stoke-on-Trent. Affordable prices.",
+    "Web development, design, SEO, Google Ads, Meta Ads, and Microsoft Ads for businesses in Stoke-on-Trent. Affordable prices.",
 };
 
 export default function StokePage() {
@@ -14,12 +14,12 @@ export default function StokePage() {
         eyebrow: "STOKE-ON-TRENT",
         headline: "Digital Marketing Agency in Stoke-on-Trent",
         subheadline:
-          "Web development, app development, graphic design, SEO, Google Ads, Meta Ads, and Microsoft Ads — for businesses right here in Stoke-on-Trent. Affordable prices. No compromise on quality.",
+          "Web development, graphic design, SEO, Google Ads, Meta Ads, and Microsoft Ads — for businesses right here in Stoke-on-Trent. Affordable prices. No compromise on quality.",
         storyHeading: "Based in Stoke-on-Trent. Built for Stoke Businesses.",
         story: [
           "We are not a London agency pretending to know Stoke. We live here. We work here. We understand the local market because we are part of it.",
           "Whether you run a shop in Hanley, a cafe in Burslem, a trades business in Longton, or an online store in Tunstall, we know what it takes to get customers in Stoke-on-Trent.",
-          "We offer the full package — websites, apps, design, SEO, and paid ads — all under one roof, at prices that make sense for local businesses.",
+          "We offer the full package — websites, design, SEO, and paid ads — all under one roof, at prices that make sense for local businesses.",
         ],
         whyHeading: "Why Work With Us in Stoke-on-Trent",
         why: [
@@ -45,10 +45,6 @@ export default function StokePage() {
           {
             title: "Web Development",
             text: "Fast, mobile-friendly websites built to bring in local customers. Whether you need a simple one-page site or a full online store, we build it right.",
-          },
-          {
-            title: "App Development",
-            text: "Custom mobile apps for Stoke businesses. Perfect for booking systems, loyalty programs, or connecting with your customers.",
           },
           {
             title: "Graphic Design",

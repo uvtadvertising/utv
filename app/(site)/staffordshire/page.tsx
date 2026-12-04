@@ -4,7 +4,7 @@ import { LocationView } from "@/components/sections/location-view";
 export const metadata: Metadata = {
   title: "Digital Marketing Agency for Staffordshire | UVT Advertising",
   description:
-    "Websites, apps, design, SEO, and ads for businesses across Staffordshire. Based in Stoke-on-Trent. Fair prices.",
+    "Websites, design, SEO, and ads for businesses across Staffordshire. Based in Stoke-on-Trent. Fair prices.",
 };
 
 export default function StaffordshirePage() {
@@ -14,7 +14,7 @@ export default function StaffordshirePage() {
         eyebrow: "STAFFORDSHIRE",
         headline: "Digital Marketing Agency for Staffordshire Businesses",
         subheadline:
-          "Web development, app development, graphic design, SEO, Google Ads, Meta Ads, and Microsoft Ads — for businesses across Staffordshire. Affordable prices. No compromise on quality.",
+          "Web development, graphic design, SEO, Google Ads, Meta Ads, and Microsoft Ads — for businesses across Staffordshire. Affordable prices. No compromise on quality.",
         storyHeading: "Helping Staffordshire Businesses Grow Online",
         story: [
           "From Stafford to Leek, from Newcastle-under-Lyme to Uttoxeter, we help businesses across Staffordshire get more customers online.",
@@ -33,7 +33,7 @@ export default function StaffordshirePage() {
           },
           {
             title: "All Services in One Place",
-            text: "Website, app, design, SEO, Google Ads, Meta Ads, Microsoft Ads — we handle everything. One team. One contact. No hassle.",
+            text: "Website, design, SEO, Google Ads, Meta Ads, Microsoft Ads — we handle everything. One team. One contact. No hassle.",
           },
           {
             title: "Coverage Across the Whole County",
@@ -45,10 +45,6 @@ export default function StaffordshirePage() {
           {
             title: "Web Development",
             text: "Fast, professional websites that bring in customers from across Staffordshire. Mobile-friendly and built to convert.",
-          },
-          {
-            title: "App Development",
-            text: "Custom apps for Staffordshire businesses. Booking systems, customer portals, loyalty apps — built for your needs.",
           },
           {
             title: "Graphic Design",

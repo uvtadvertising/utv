@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function PortfolioPage() {
   return (
     <>
-      <section className="relative isolate overflow-hidden bg-[#07172d] text-white">
+      <section className="relative isolate overflow-hidden bg-background text-white">
         <div className="pointer-events-none absolute -right-32 -top-36 size-[620px] rounded-full bg-[#347fff]/20 blur-[150px]" />
         <div className="pointer-events-none absolute -bottom-48 left-[-10%] size-[500px] rounded-full bg-[#49a88d]/10 blur-[130px]" />
 

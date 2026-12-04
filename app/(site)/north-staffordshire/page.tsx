@@ -4,7 +4,7 @@ import { LocationView } from "@/components/sections/location-view";
 export const metadata: Metadata = {
   title: "Digital Marketing Agency for North Staffordshire | UVT Advertising",
   description:
-    "Websites, apps, design, SEO, and ads for businesses across North Staffordshire, including Newcastle-under-Lyme, Kidsgrove, Biddulph, Leek, and Cheadle.",
+    "Websites, design, SEO, and ads for businesses across North Staffordshire, including Newcastle-under-Lyme, Kidsgrove, Biddulph, Leek, and Cheadle.",
 };
 
 export default function NorthStaffordshirePage() {
@@ -14,7 +14,7 @@ export default function NorthStaffordshirePage() {
         eyebrow: "NORTH STAFFORDSHIRE",
         headline: "Digital Marketing Agency for North Staffordshire Businesses",
         subheadline:
-          "Web development, app development, graphic design, SEO, Google Ads, Meta Ads, and Microsoft Ads — helping businesses across North Staffordshire reach more customers. Fair prices. No compromise on quality.",
+          "Web development, graphic design, SEO, Google Ads, Meta Ads, and Microsoft Ads — helping businesses across North Staffordshire reach more customers. Fair prices. No compromise on quality.",
         storyHeading: "Helping North Staffordshire Businesses Grow Online",
         story: [
           "From Newcastle-under-Lyme and Kidsgrove to Biddulph, Leek, and Cheadle, we help North Staffordshire businesses get found online and grow.",
@@ -33,7 +33,7 @@ export default function NorthStaffordshirePage() {
           },
           {
             title: "All Services in One Place",
-            text: "Websites, apps, design, SEO, Google Ads, Meta Ads, and Microsoft Ads — all handled by one team, with one point of contact.",
+            text: "Websites, design, SEO, Google Ads, Meta Ads, and Microsoft Ads — all handled by one team, with one point of contact.",
           },
           {
             title: "Focused on Local Growth",
@@ -45,10 +45,6 @@ export default function NorthStaffordshirePage() {
           {
             title: "Web Development",
             text: "Fast, mobile-friendly websites designed to build trust and turn visitors into customers.",
-          },
-          {
-            title: "App Development",
-            text: "Custom apps, booking systems, and customer portals built around the way your business works.",
           },
           {
             title: "Graphic Design",

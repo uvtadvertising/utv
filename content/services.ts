@@ -18,22 +18,6 @@ export const services = [
       "Small businesses, tradespeople, shops, online stores, professional services.",
   },
   {
-    id: "app-development",
-    slug: "app-development",
-    title: "App Development",
-    icon: "📱",
-    description:
-      "A mobile app can transform how you connect with your customers. Whether you need a booking system, a loyalty app, or a customer portal, we build apps that are simple and useful.",
-    tags: ["iPhone", "Android", "Custom"],
-    highlights: [
-      "Custom design for your business",
-      "Works on iPhone and Android",
-      "Easy for your customers to use",
-      "Built to grow with your business",
-    ],
-    perfectFor: "Restaurants, salons, gyms, service businesses, online stores.",
-  },
-  {
     id: "graphic-design",
     slug: "graphic-design",
     title: "Graphic Design",

@@ -362,11 +362,11 @@ export function WebDevelopmentDetail() {
         <div className="pointer-events-none absolute -left-40 top-[45%] size-[400px] rounded-full bg-[#e7f4ed] blur-[120px]" />
         <div className="relative mx-auto max-w-7xl px-5 pb-16 pt-28 sm:px-8 sm:pb-20 sm:pt-32 lg:px-16 lg:pb-24">
           <Link
-            href="/portfolio"
+            href="/services"
             className="inline-flex items-center gap-2 text-sm font-medium text-[#68778d] transition-colors hover:text-[#347fff]"
           >
             <ArrowIcon className="size-3.5 rotate-180" />
-            Back to portfolio
+            All services
           </Link>
 
           <div className="mt-9 grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
@@ -431,14 +431,14 @@ export function WebDevelopmentDetail() {
           <div className="grid gap-5 md:grid-cols-[0.9fr_1.1fr] md:items-end">
             <div>
               <p className="text-[10px] font-bold tracking-[0.16em] text-[#2869d8]">
-                SELECTED WEB &amp; APP PROJECTS
+                SELECTED WEBSITE &amp; PLATFORM PROJECTS
               </p>
               <h2 className="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.05em] text-[#10213a] sm:text-4xl">
                 From EV bookings to customer automation.
               </h2>
             </div>
             <p className="max-w-2xl text-sm leading-relaxed text-[#68778d] sm:text-base">
-              A mix of full-stack platforms and a sports venue demo. Each
+              A mix of full-stack websites and online platforms. Each
               project highlights its key workflows and technologies without
               making unsupported performance claims.
             </p>

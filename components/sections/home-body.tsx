@@ -33,10 +33,6 @@ const services = [
     text: "Fast, mobile-friendly websites that look great and bring in customers. Built to convert visitors into buyers.",
   },
   {
-    title: "App Development",
-    text: "Custom mobile apps for your business. Simple, useful, and built for your customers.",
-  },
-  {
     title: "Graphic Design",
     text: "Logos, social media posts, flyers, banners — clean designs that make your brand look professional.",
   },
@@ -77,7 +73,6 @@ const promise = [
 
 const experts = [
   "Web Development",
-  "App Development",
   "Graphic Design",
   "SEO (Search Engine Optimization)",
   "Google Ads",

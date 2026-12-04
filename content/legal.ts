@@ -89,7 +89,7 @@ export const termsOfService: LegalPage = {
     {
       heading: "1. About UVT",
       paragraphs: [
-        "UVT Advertising provides websites, apps, design, SEO, and paid advertising for businesses in Stoke-on-Trent and across Staffordshire. Contact: info@uvtadvertising.co.uk",
+        "UVT Advertising provides websites, design, SEO, and paid advertising for businesses in Stoke-on-Trent and across Staffordshire. Contact: info@uvtadvertising.co.uk",
       ],
     },
     {

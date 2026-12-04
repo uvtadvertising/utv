@@ -12,7 +12,7 @@ const jakarta = Plus_Jakarta_Sans({
 
 const title = "UVT Advertising | Digital Marketing in Stoke-on-Trent";
 const description =
-  "Affordable digital marketing for Stoke-on-Trent and Staffordshire businesses. Websites, apps, design, SEO, Google Ads, Meta Ads, and Microsoft Ads.";
+  "Affordable digital marketing for Stoke-on-Trent and Staffordshire businesses. Websites, design, SEO, Google Ads, Meta Ads, and Microsoft Ads.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
