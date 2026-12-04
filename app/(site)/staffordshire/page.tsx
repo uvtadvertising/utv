@@ -86,7 +86,7 @@ export default function StaffordshirePage() {
         promiseClose: "We want to be the agency Staffordshire businesses trust and recommend.",
         areasHeading: "Serving Businesses Across Staffordshire",
         areas:
-          "Stoke-on-Trent | Newcastle-under-Lyme | Stafford | Leek | Stone | Cheadle | Uttoxeter | Kidsgrove | Biddulph | Alsager | Sandbach | Rugeley | Cannock | Lichfield | Tamworth | Burton upon Trent | And surrounding areas",
+          "Stafford | Stone | Uttoxeter | Rugeley | Cannock | Lichfield | Tamworth | Burton upon Trent | And surrounding areas",
         ctaHeading: "Let's Grow Your Staffordshire Business Together",
         ctaText:
           "Get a free, no-obligation quote. Tell us what you need, and we will show you how we can help — at a price that works for you.",

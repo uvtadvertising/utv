@@ -28,6 +28,7 @@ export const serviceLinks = [
 export const serviceAreas = [
   { label: "Stoke-on-Trent", href: "/stoke-on-trent" },
   { label: "Staffordshire", href: "/staffordshire" },
+  { label: "North Staffordshire", href: "/north-staffordshire" },
 ] as const;
 
 export const promisePoints = [

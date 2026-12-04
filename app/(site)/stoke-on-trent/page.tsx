@@ -85,7 +85,7 @@ export default function StokePage() {
         promiseClose: "We want to be the agency Stoke businesses recommend to their friends.",
         areasHeading: "Serving All of Stoke-on-Trent",
         areas:
-          "Hanley | Burslem | Longton | Tunstall | Fenton | Stoke | Hartshill | Penkhull | Shelton | Abbey Hulton | Bentilee | Blurton | Meir | Trentham | And surrounding areas",
+          "Hanley | Burslem | Tunstall | Stoke | Fenton | Longton | And surrounding areas",
         ctaHeading: "Let's Grow Your Stoke Business Together",
         ctaText:
           "Get a free, no-obligation quote. Tell us what you need, and we will show you how we can help — at a price that works for you.",
