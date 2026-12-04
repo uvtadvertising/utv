@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
+import { useState } from "react";
 import { ArrowIcon } from "@/components/icons/arrow";
 import { CommunityInitiative } from "@/components/sections/community-initiative";
 
@@ -84,8 +85,41 @@ const experts = [
   "Microsoft Ads",
 ];
 
+const sampleReviews = [
+  {
+    name: "Olivia Bennett",
+    location: "Stoke-on-Trent",
+    text: "We needed a clearer website to explain our services. The team guided us through the process and delivered a design that feels much more professional.",
+  },
+  {
+    name: "Daniel Hughes",
+    location: "Newcastle-under-Lyme",
+    text: "Communication was straightforward and the project stayed organised. We now have a site that works smoothly on mobile and is easier to update.",
+  },
+  {
+    name: "Megan Foster",
+    location: "Stafford",
+    text: "UVT helped us improve our online presence with practical advice and a website that presents our business clearly.",
+  },
+  {
+    name: "Ryan Clarke",
+    location: "Leek",
+    text: "The team took time to understand our goals and made the whole process simple. The finished site gives customers a better first impression.",
+  },
+];
+
 export function HomeBody() {
   const reduce = useReducedMotion();
+  const [reviewIndex, setReviewIndex] = useState(0);
+  const activeReview = sampleReviews[reviewIndex];
+
+  function showPreviousReview() {
+    setReviewIndex((index) => (index - 1 + sampleReviews.length) % sampleReviews.length);
+  }
+
+  function showNextReview() {
+    setReviewIndex((index) => (index + 1) % sampleReviews.length);
+  }
 
   return (
     <>
@@ -231,6 +265,74 @@ export function HomeBody() {
       </section>
 
       <CommunityInitiative />
+
+      <section className="relative overflow-hidden bg-[#FAF9F6] py-16 md:py-20">
+        <div className="pointer-events-none absolute -right-20 top-0 size-[320px] rounded-full bg-accent/10 blur-[120px]" />
+        <div className="relative mx-auto grid max-w-7xl gap-8 px-5 md:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:px-16">
+          <div>
+            <p className="inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/10 px-3.5 py-1 text-[11px] font-semibold tracking-[0.14em] text-accent">
+              <span className="size-1.5 rounded-full bg-accent" />
+              TESTIMONIALS
+            </p>
+            <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-black sm:text-4xl">
+              A preview of our testimonials.
+            </h2>
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-[#4B5563]">
+              These four reviews are fictional examples for preview only, not
+              real customer feedback. They should be replaced with genuine,
+              permission-approved reviews before publishing.
+            </p>
+            <Link
+              href="/contact"
+              className="mt-6 inline-flex rounded-xl bg-gradient-to-r from-accent to-accent-end px-5 py-3 text-sm font-semibold text-white shadow-[0_12px_32px_rgba(59,158,255,0.25)] transition-all hover:brightness-110"
+            >
+              Share Your Feedback
+            </Link>
+          </div>
+          <div className="relative overflow-hidden rounded-3xl border border-black/5 bg-white p-7 shadow-[0_16px_44px_rgba(15,23,42,0.08)] sm:p-9">
+            <div className="flex items-center justify-between gap-4">
+              <span className="rounded-full border border-amber-300 bg-amber-50 px-3 py-1 text-[10px] font-bold tracking-[0.12em] text-amber-800">
+                FICTIONAL SAMPLE — NOT A REAL REVIEW
+              </span>
+              <div className="flex shrink-0 gap-2">
+                <button
+                  type="button"
+                  aria-label="Show previous sample review"
+                  onClick={showPreviousReview}
+                  className="flex size-10 items-center justify-center rounded-full border border-black/10 text-black/70 transition-colors hover:border-accent/40 hover:bg-accent/10 hover:text-accent"
+                >
+                  <ArrowIcon className="size-4 rotate-180" />
+                </button>
+                <button
+                  type="button"
+                  aria-label="Show next sample review"
+                  onClick={showNextReview}
+                  className="flex size-10 items-center justify-center rounded-full border border-black/10 text-black/70 transition-colors hover:border-accent/40 hover:bg-accent/10 hover:text-accent"
+                >
+                  <ArrowIcon className="size-4" />
+                </button>
+              </div>
+            </div>
+            <div className="mt-7 min-h-44" aria-live="polite">
+              <span className="text-5xl font-extrabold leading-none text-accent/40" aria-hidden>
+                “
+              </span>
+              <p className="mt-2 text-lg leading-relaxed text-[#344054]">
+                {activeReview.text}
+              </p>
+            </div>
+            <div className="mt-6 flex items-end justify-between gap-4 border-t border-black/5 pt-5">
+              <div>
+                <h3 className="font-bold text-black">{activeReview.name}</h3>
+                <p className="mt-1 text-sm text-[#667085]">{activeReview.location}, UK</p>
+              </div>
+              <p className="text-xs font-medium text-[#667085]">
+                {reviewIndex + 1} / {sampleReviews.length}
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section className="bg-background py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-8 lg:px-16">
