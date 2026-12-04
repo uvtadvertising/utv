@@ -14,6 +14,7 @@ const staticRoutes = [
   "/contact",
   "/stoke-on-trent",
   "/staffordshire",
+  "/north-staffordshire",
   "/privacy",
   "/terms",
   "/cookies",
